@@ -3,11 +3,11 @@ This project is an interactive Customer Behavior Dashboard developed in Power BI
 This project was created as part of my Power BI learning journey and helped me gain hands-on experience in data analysis and dashboard development.
 
 Tools & Technologies
-Power BI
-PostgreSQL
-SQL
-Data Visualization
-Data Analysis
+1. Power BI
+2. PostgreSQL
+3. SQL
+4. Data Visualization
+5. Data Analysis
 
 Skills Learned
 
