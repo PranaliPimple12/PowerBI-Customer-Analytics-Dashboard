@@ -10,11 +10,12 @@ Data Visualization
 Data Analysis
 
 Skills Learned
-Connecting PostgreSQL with Power BI
-Writing SQL queries for data extraction
-Data cleaning and transformation
-Creating calculated measures using DAX
-Building interactive dashboards
-Designing professional Power BI reports
-Working with slicers and filters
-Business insight generation through visualization
+
+1. Connecting PostgreSQL with Power BI
+2. Writing SQL queries for data extraction
+3. Data cleaning and transformation
+4. Creating calculated measures using DAX
+5. Building interactive dashboards
+6. Designing professional Power BI reports
+7. Working with slicers and filters
+8. Business insight generation through visualization
