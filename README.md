@@ -1,21 +1,32 @@
-This project is an interactive Customer Behavior Dashboard developed in Power BI using customer shopping data stored in PostgreSQL. The dashboard provides meaningful business insights by analyzing customer demographics, purchasing behavior, revenue, subscription status, and product categories through interactive visualizations.
+# Face Recognizer – Facial Recognition Powered Image Retrieval
 
-This project was created as part of my Power BI learning journey and helped me gain hands-on experience in data analysis and dashboard development.
+An AI-powered web application that helps users find their personal photos from large event galleries using facial recognition technology.
 
-Tools & Technologies
-1. Power BI
-2. PostgreSQL
-3. SQL
-4. Data Visualization
-5. Data Analysis
+### Project Preview
 
-Skills Learned
+![Face Recognizer](Page.jpg)
 
-1. Connecting PostgreSQL with Power BI
-2. Writing SQL queries for data extraction
-3. Data cleaning and transformation
-4. Creating calculated measures using DAX
-5. Building interactive dashboards
-6. Designing professional Power BI reports
-7. Working with slicers and filters
-8. Business insight generation through visualization
+*Face Recognizer – AI-powered facial recognition for finding personal event photos.*
+
+### Features
+- Secure User Authentication
+- Event Creation and Photo Management
+- Search Events by Name
+- Selfie Upload and Webcam Capture
+- AI-Based Face Detection and Recognition
+- Automatic Matching Photo Retrieval
+- Download Matched Photos
+- Responsive Web Interface
+
+### Technologies Used
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Python, Flask
+- **Authentication:** Firebase Authentication
+- **AI:** face-api.js
+- **Models:** Tiny Face Detector, Face Landmark Detection, Face Recognition
+- **Storage:** Firebase Storage
+
+### Objective
+To simplify event photo searching by using AI-based facial recognition, saving time and providing a convenient way to retrieve personal photographs.
+
+⭐ If you like this project, don't forget to star the repository!
